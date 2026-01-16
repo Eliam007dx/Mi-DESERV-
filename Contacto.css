@@ -1,0 +1,134 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: black;
+    color:whitesmoke;
+    margin: 0%;
+    padding:0%;
+}
+
+.tc {
+    display:flex;
+    justify-content: center;
+}
+
+header {
+    background-color: black;
+    color: silver;
+   align-content: center;
+    height:14cm;    
+    width: auto;
+}
+
+header .Logo {
+    margin-top: 4px;
+    height:auto;
+    position:relative;
+    background-color:black;
+     display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;
+}
+
+
+nav ul{
+    list-style: none;
+    background-color:silver;
+    margin: 20px;
+    padding: 0%;
+    overflow: hidden;
+    display:flex;
+    justify-content: center;
+    margin-bottom: 4cm;
+}
+
+nav ul li{
+    padding: 14px 20px;
+}
+
+nav ul li a{
+    color:black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.contacto {
+  max-width: 720px;
+  margin: 120px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.contacto h2 {
+  font-size: 2.4rem;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  color: orange;
+}
+
+.contacto-texto {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 50px;
+  line-height: 1.6;
+}
+
+.contacto-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+  width: 100%;
+  padding: 16px;
+  font-size: 1rem;
+  border: 1px solid whitesmoke;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+}
+
+.contacto-form input:focus,
+.contacto-form textarea:focus {
+  border-color:orange;
+}
+
+.contacto-form button {
+  padding: 16px;
+  background-color:whitesmoke;
+  color:orange;
+  border: none;
+  font-size: 0.95rem;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contacto-form button:hover {
+  background-color:silver;
+  transform: translateY(-1px);
+}
+
+.contacto p {
+    color:orange;
+}
+
+.final {
+    color:orange;
+    text-align: center;
+}
+
+
+
+
+footer{
+        background-color:silver;
+        color:whitesmoke;
+        text-align:center;
+        padding: 15px;
+        color:black;
+       
+    }
